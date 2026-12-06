@@ -7,6 +7,7 @@ on:
     branches: [develop, main, "release/**"]
 
 permissions:
+  contents: read
   packages: write
 
 jobs:
