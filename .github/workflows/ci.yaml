@@ -14,4 +14,4 @@ jobs:
     uses: RJZauner/pipeline-lib/.github/workflows/go-test.yaml@main
 
   build_and_push:
-    uses: RJZauner/pipeline-lib/.github/workflows/go-build-push@main
+    uses: RJZauner/pipeline-lib/.github/workflows/go-build-push.yaml@main
