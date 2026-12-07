@@ -16,6 +16,9 @@ jobs:
 
   test:
     uses: RJZauner/pipeline-lib/.github/workflows/go-test.yaml@main
+    with: 
+      output_name: "test_coverage"
+      output_path: "test_coverage.out"
 
   build_and_push:
     uses: RJZauner/pipeline-lib/.github/workflows/go-build-push.yaml@main
