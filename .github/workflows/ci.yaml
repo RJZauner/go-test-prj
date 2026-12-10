@@ -12,12 +12,7 @@ permissions:
 
 jobs:
   vulncheck:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: golang/govulncheck-action@v1
-        with:
-          go-version-file: go.mod
-          go-package: ./...
+    uses: RJZauner/pipeline-lib/.github/workflows/go-vulncheck.yaml@main
 
   lint:
     uses: RJZauner/pipeline-lib/.github/workflows/go-lint.yaml@main
