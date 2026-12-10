@@ -9,7 +9,7 @@ import (
 func main() {
 	e := echo.New()
 
-	// Comment added to test pipeline - test
+	// Comment added to test pipeline - testing
 	e.Use(middleware.RequestLogger())
 	e.Use(middleware.Recover())
 
