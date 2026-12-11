@@ -16,6 +16,8 @@ jobs:
 
   lint:
     uses: RJZauner/pipeline-lib/.github/workflows/go-lint.yaml@v1.0.0
+    with:
+      go_version_file: "go.mod"
 
   test:
     uses: RJZauner/pipeline-lib/.github/workflows/go-test.yaml@v1.0.0
