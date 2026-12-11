@@ -12,18 +12,18 @@ permissions:
 
 jobs:
   vulncheck:
-    uses: RJZauner/pipeline-lib/.github/workflows/go-vulncheck.yaml@v1.0.0
+    uses: RJZauner/pipeline-lib/.github/workflows/go-vulncheck.yaml@v1.0.1
 
   lint:
-    uses: RJZauner/pipeline-lib/.github/workflows/go-lint.yaml@v1.0.0
+    uses: RJZauner/pipeline-lib/.github/workflows/go-lint.yaml@v1.0.1
     with:
       go_version_file: "go.mod"
 
   test:
-    uses: RJZauner/pipeline-lib/.github/workflows/go-test.yaml@v1.0.0
+    uses: RJZauner/pipeline-lib/.github/workflows/go-test.yaml@v1.0.1
     with: 
       output_name: "test_coverage"
       output_path: "test_coverage.out"
 
   build_and_push:
-    uses: RJZauner/pipeline-lib/.github/workflows/go-build-push.yaml@v1.0.0
+    uses: RJZauner/pipeline-lib/.github/workflows/go-build-push.yaml@v1.0.1
